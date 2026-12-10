@@ -1,6 +1,6 @@
 # Concrete Compressive Strength Estimation
 
-AIT511 Machine Learning Project II, problem 4.4. The model estimates measured concrete compressive strength in MPa from seven ingredient amounts in kg/m³ and curing age in days.
+AIT511 Machine Learning Project II, problem 4.4. The model estimates measured concrete compressive strength in MPa from seven ingredient amounts in kg/m³ and curing age in days
 
 ## Run locally
 
