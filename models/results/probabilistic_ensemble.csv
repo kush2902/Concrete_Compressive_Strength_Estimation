@@ -1,0 +1,2 @@
+model,CV RMSE,RMSE SD,CV MAE,CV R²,best_parameters
+Probabilistic ensemble,5.794345833266386,0.43367352511206925,4.00371770080367,0.8612521310223185,"{""model__n_components"": 2}"

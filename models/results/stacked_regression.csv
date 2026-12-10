@@ -1,0 +1,2 @@
+model,CV RMSE,RMSE SD,CV MAE,CV R²,best_parameters
+Stacked regression,5.503154702815104,0.4426331499425503,3.9215427526605753,0.8741173148511002,"{""model__final_estimator__alpha"": 10}"

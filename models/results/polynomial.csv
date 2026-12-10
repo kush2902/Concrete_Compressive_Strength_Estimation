@@ -1,0 +1,2 @@
+model,CV RMSE,RMSE SD,CV MAE,CV R²,best_parameters
+Polynomial regression,8.019516247302258,0.5422209044590479,6.039868350343884,0.7382825986268873,"{""polynomial__degree"": 2}"

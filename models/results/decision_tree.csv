@@ -1,0 +1,2 @@
+model,CV RMSE,RMSE SD,CV MAE,CV R²,best_parameters
+Decision tree,7.278936680140843,0.2946327501176444,5.322678390181849,0.7838580314569672,"{""model__max_depth"": null, ""model__min_samples_leaf"": 4}"

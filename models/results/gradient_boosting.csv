@@ -1,0 +1,2 @@
+model,CV RMSE,RMSE SD,CV MAE,CV R²,best_parameters
+Gradient boosting,5.61250261056077,0.44502333447029374,4.080835863504136,0.8691529026155156,"{""model__learning_rate"": 0.1, ""model__max_depth"": 4, ""model__n_estimators"": 240}"

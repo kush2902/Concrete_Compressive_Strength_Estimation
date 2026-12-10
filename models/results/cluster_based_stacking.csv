@@ -1,0 +1,2 @@
+model,CV RMSE,RMSE SD,CV MAE,CV R²,best_parameters
+Cluster-based stacking,5.817219088494019,0.3732730704184919,3.9998308502555937,0.8615623032047578,"{""model__n_clusters"": 2}"

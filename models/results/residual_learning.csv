@@ -1,0 +1,2 @@
+model,CV RMSE,RMSE SD,CV MAE,CV R²,best_parameters
+Residual learning,6.400798462529234,0.7028518796255188,4.471245953128667,0.8315313390118501,"{""model__shrinkage"": 0.75}"

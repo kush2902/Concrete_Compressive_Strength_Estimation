@@ -1,0 +1,211 @@
+{
+  "model": "Bayesian hybrid",
+  "mae": 3.896893741285898,
+  "mse": 33.38044759300206,
+  "rmse": 5.777581465717473,
+  "r2": 0.8965457630846898,
+  "residual_mean": -0.1423353278435841,
+  "residual_max_abs": 24.965226634304585,
+  "raw_rows": 1030,
+  "missing": {
+    "Cement": 0,
+    "Blast furnace slag": 0,
+    "Fly ash": 0,
+    "Water": 0,
+    "Superplasticizer": 0,
+    "Coarse aggregate": 0,
+    "Fine aggregate": 0,
+    "Curing age": 0,
+    "Strength (MPa)": 0
+  },
+  "duplicates": 25,
+  "train_rows": 799,
+  "test_rows": 206,
+  "train_recipes": 342,
+  "test_recipes": 86,
+  "sha256": "dad85d14de8aee4e07479daa774e6b569a313715b71a3b92c95a07cf91c2c9a7",
+  "eda": {
+    "summary": {
+      "Cement": {
+        "count": 799.0,
+        "mean": 277.62640801001254,
+        "std": 102.49589390755371,
+        "min": 108.3,
+        "25%": 192.0,
+        "50%": 266.0,
+        "75%": 339.0,
+        "max": 540.0
+      },
+      "Blast furnace slag": {
+        "count": 799.0,
+        "mean": 70.21689612015018,
+        "std": 87.39942458863281,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 15.0,
+        "75%": 137.1,
+        "max": 359.4
+      },
+      "Fly ash": {
+        "count": 799.0,
+        "mean": 55.925219023779725,
+        "std": 63.974684797254596,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 117.54,
+        "max": 200.1
+      },
+      "Water": {
+        "count": 799.0,
+        "mean": 182.55006257822276,
+        "std": 21.432424183630182,
+        "min": 121.75,
+        "25%": 166.61,
+        "50%": 185.7,
+        "75%": 193.0,
+        "max": 246.9
+      },
+      "Superplasticizer": {
+        "count": 799.0,
+        "mean": 5.820819774718398,
+        "std": 5.714886170775547,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 6.0,
+        "75%": 9.9,
+        "max": 32.2
+      },
+      "Coarse aggregate": {
+        "count": 799.0,
+        "mean": 974.0481226533167,
+        "std": 73.8095427552178,
+        "min": 801.0,
+        "25%": 932.0,
+        "50%": 968.0,
+        "75%": 1025.0,
+        "max": 1125.0
+      },
+      "Fine aggregate": {
+        "count": 799.0,
+        "mean": 772.956508135169,
+        "std": 83.1422810228425,
+        "min": 594.0,
+        "25%": 716.95,
+        "50%": 780.58,
+        "75%": 829.75,
+        "max": 992.6
+      },
+      "Curing age": {
+        "count": 799.0,
+        "mean": 47.57947434292866,
+        "std": 67.01276113256687,
+        "min": 1.0,
+        "25%": 14.0,
+        "50%": 28.0,
+        "75%": 56.0,
+        "max": 365.0
+      },
+      "Strength (MPa)": {
+        "count": 799.0,
+        "mean": 34.965311698213206,
+        "std": 15.810256527214374,
+        "min": 2.331807832,
+        "25%": 23.66478625290602,
+        "50%": 33.71882378,
+        "75%": 44.471202000000005,
+        "max": 80.19984832
+      }
+    },
+    "skew": {
+      "Cement": 0.6027282944354023,
+      "Blast furnace slag": 0.9427071551009754,
+      "Fly ash": 0.49103102594487436,
+      "Water": -0.009223633750031102,
+      "Superplasticizer": 0.943354657369464,
+      "Coarse aggregate": -0.010277262115426926,
+      "Fine aggregate": -0.30101824245617426,
+      "Curing age": 3.118547192413637,
+      "Strength (MPa)": 0.38476088388019497
+    },
+    "outliers": {
+      "Cement": 0,
+      "Blast furnace slag": 2,
+      "Fly ash": 0,
+      "Water": 13,
+      "Superplasticizer": 5,
+      "Coarse aggregate": 0,
+      "Fine aggregate": 0,
+      "Curing age": 56,
+      "Strength (MPa)": 5
+    },
+    "correlation": {
+      "Cement": 0.4513762495789211,
+      "Blast furnace slag": 0.10726318760178262,
+      "Fly ash": -0.052020345879423384,
+      "Water": -0.24413123352206914,
+      "Superplasticizer": 0.31983318492034185,
+      "Coarse aggregate": -0.10148311420498807,
+      "Fine aggregate": -0.20630152881348285,
+      "Curing age": 0.33601401513793344
+    },
+    "pca_variance": [
+      0.3016739923846908,
+      0.4921773402771251,
+      0.6328966709040449,
+      0.7575284774721969,
+      0.8758191213164033,
+      0.9729485592375223,
+      0.9960922283675742,
+      1.0
+    ],
+    "silhouette": 0.24117509265647386,
+    "cluster_sizes": [
+      313,
+      224,
+      262
+    ]
+  },
+  "inputs": {
+    "Cement": {
+      "min": 108.3,
+      "max": 540.0,
+      "default": 540.0
+    },
+    "Blast furnace slag": {
+      "min": 0.0,
+      "max": 359.4,
+      "default": 0.0
+    },
+    "Fly ash": {
+      "min": 0.0,
+      "max": 200.1,
+      "default": 0.0
+    },
+    "Water": {
+      "min": 121.75,
+      "max": 246.9,
+      "default": 162.0
+    },
+    "Superplasticizer": {
+      "min": 0.0,
+      "max": 32.2,
+      "default": 2.5
+    },
+    "Coarse aggregate": {
+      "min": 801.0,
+      "max": 1125.0,
+      "default": 1055.0
+    },
+    "Fine aggregate": {
+      "min": 594.0,
+      "max": 992.6,
+      "default": 676.0
+    },
+    "Curing age": {
+      "min": 1.0,
+      "max": 365.0,
+      "default": 28.0
+    }
+  }
+}

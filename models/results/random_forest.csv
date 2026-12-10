@@ -1,0 +1,2 @@
+model,CV RMSE,RMSE SD,CV MAE,CV R²,best_parameters
+Random forest,5.8778222404166,0.2719736929833145,4.338134952300114,0.8584584908132615,"{""model__max_features"": 0.7, ""model__min_samples_leaf"": 1}"

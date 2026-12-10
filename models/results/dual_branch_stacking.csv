@@ -1,0 +1,2 @@
+model,CV RMSE,RMSE SD,CV MAE,CV R²,best_parameters
+Dual-branch stacking,5.591560772512262,0.46613811073608225,4.001261317108411,0.8699372521745644,"{""model__final_estimator__alpha"": 10}"

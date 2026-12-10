@@ -1,0 +1,2 @@
+model,CV RMSE,RMSE SD,CV MAE,CV R²,best_parameters
+PCA Ridge,10.48890476347754,0.20876377247710975,8.407692459937463,0.5522807843433422,"{""model__alpha"": 1, ""pca__n_components"": 7}"

@@ -1,0 +1,2 @@
+model,CV RMSE,RMSE SD,CV MAE,CV R²,best_parameters
+Bayesian hybrid,5.41273800733182,0.6035968518720101,3.877188316857847,0.8792411540026002,"{""model__shrinkage"": 1.0}"
